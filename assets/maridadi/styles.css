@@ -1,0 +1,16 @@
+/* 
+p{
+  color: blue;font-size: xx-large;
+  font-style: italic;  
+} */
+
+/* styling classes */
+.external_css{
+  color: blue;font-size: xx-large;
+  font-style: italic;  
+}
+
+#external_id{
+  color: blue;font-size: xx-large;
+  font-style: italic;  
+}
